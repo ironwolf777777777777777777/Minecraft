@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<!--This website template was created by Zayla Wright -->
+<html lang="en">
+<head>
+	<title>Minecraft: Beating the game and more</title>
+	<meta charset="utf-8">
+	<meta name="description" content="Crafting items ">
+	<meta name="keywords" content=" crafting, creating, making">
+	<meta name="author" content="Z.Wright ">
+	<link rel="stylesheet" href="css/style.css">
+	<link href="https://fonts.googleapis.com/css2?family=Francois+One&family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="shortcut icon" href="Images/favicon.jpg">
+<style>
+  nav a {
+    font-size: 35px; /* Increase this value to make it bigger */
+  }
+</style>
+</head>
+<body>
+
+<div id="container">
+
+		<!--Use the header area for the website name or logo -->
+		<header>
+				
+				<a href="the_basics.html"><img src="images/minecraft_logo.png" alt="Minecraft logo" ></a>
+		</header>
+		
+		<!-- Use the nav area to add hyperlinks to other pages within the website -->
+		<nav>
+			<ul>
+			<li><a href="the_basics.html" class="nav-button">The Basics</a></li> 
+			<li><a href="how_to_play.html" class="nav-button">How To Play</a></li>  
+			<li><a href="crafting.html" class="nav-button">Crafting</a></li>  
+			<li><a href="helpful_sites.html" class="nav-button">Helpfull Sites</a></li>  
+			<li><a href="contact.html" class="nav-button">Questions?</a></li> 
+			</ul>
+		</nav>
+
+		<!-- Use the main area to add the main content of the webpage -->
+		<main>
+		<h3>Crafting</h3>
+		<p>There are a few crafting recipes specifically that you will need. You will need to be able to craft: </p>
+<ol>
+<li>		crafting table</li>
+<li>tools</li>
+<Li> bed</li>
+<Li>torches</li>
+<li> furnace</li>
+<li>eye of ender</li> 
+<Li> nether portal</li>
+</ol>
+<p>  Below are images showing how to craft each. </p>
+			<style>
+		
+  /* 1. The Outer Container */
+  .slider-container {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  gap: 20px; /* This is the space between cards */
+  padding: 10px;
+  scroll-behavior: smooth;
+  list-style: none;
+}
+
+/* 2. The Cards - The math for showing 3 items */
+.recipe-card {
+  /* 33.33% makes 3 fit. We subtract some to account for the gaps. */
+  flex: 0 0 calc(33.33% - 14px); 
+  scroll-snap-align: start;
+  background: #008000;
+  padding: 15px;
+  border: 6px solid #000;
+  border-radius: 8px;
+  box-sizing: border-box; /* Ensures padding doesn't break the width */
+  text-align: center;
+}
+
+.recipe-card img {
+ width: 100%;
+  height: auto;
+  border:6px solid black; /* Adds the border */
+  box-sizing: border-box;  /* Prevents the border from making the image wider than the card */
+ 
+}
+
+  /* Hide scrollbar for a cleaner look (Optional) */
+  .slider-container::-webkit-scrollbar {
+    display: none;
+  }
+</style>
+
+<!-- The Scrollable Area -->
+<div class="slider-container" id="recipeSlider">
+  
+  <div class="recipe-card">
+    <h3>Crafting table</h3>
+    <img src="Images/Crafting table.jpg" alt="Crafting table">
+    <p><i> You'll need  to collect wood from any tree. The wood will be difrent colors but it all works the same.</i></p>
+  </div>
+
+  <div class="recipe-card">
+    <h3>Stone Axe</h3>
+    <img src="Images/Stone axe.jpg" alt="Stone axe">
+    <p><i>To make this weapon with difrent material just replace the cobblestone. You may use wood, stone, diamonds, or iron.</i></p>
+  </div>
+
+  <div class="recipe-card">
+    <h3>Stone Pickaxe</h3>
+    <img src="Images/Stone pic.jpg" alt="Stone pickaxe">
+    <p><i>To make this weapon with difrent material just replace the cobblestone. You may use wood, stone, diamonds, or iron.</i></p>
+  </div>
+
+  <div class="recipe-card">
+    <h3>Bed</h3>
+    <img src="Images/Bed.jpg" alt="Bed">
+    <p><i>You may use any type of wood to craft this item, dont worry if its not the exact same color.</i></p>
+  </div>
+
+  <div class="recipe-card">
+    <h3>Torches</h3>
+    <img src="Images/Torch.jpg" alt="Torch">
+	 <p><i>You will need to collect coal and wood in order to craft this item. 1 coal and 1 stick is 4 torches.</i></p>
+  </div>
+
+  <div class="recipe-card">
+    <h3>Furnace</h3>
+    <img src="Images/Furnace.jpg" alt="Furnace">
+	 <p><i>You need only 9 peaces of stone total to craft this item! having more than 1 in each square will allow you to craft several furnances.</i></p>
+  </div>
+
+  <div class="recipe-card">
+    <h3>Eye of Ender</h3>
+    <img src="Images/Eye of ender.jpg" alt="Eye of ender">
+	 <p><i>To craft this item you will first need to hunt and kill an enderman. You will also need to travel to the nether to kill a blaze for its blaze rods which are used to craft blaze powder. To learn how to do this visit the How to Play page! </i></p>
+  </div>
+
+</div>
+
+<!-- 4. Navigation Buttons -->
+<div style="text-align: center; margin-top: 10px;">
+  <button onclick="document.getElementById('recipeSlider').scrollBy({left: -320, behavior: 'smooth'})">⬅ Previous</button>
+  <button onclick="document.getElementById('recipeSlider').scrollBy({left: 320, behavior: 'smooth'})">Next ➡</button>
+</div>
+	
+<p> For more information on crafting visit <a class="desktop" href="https://minecraft.wiki/w/Crafting#Recipe_book"><b>Minecraft.wiki/Crafting</b></a>	
+
+<h2> Fun fact</h2>
+<p> Did you know there are hundreds of ways to craft items in minecraft? The table below shows a few of the items and just how many difrent ways to craft them there are </p> 
+
+
+<!-- The class "stats-table" now connects to your external CSS -->
+<table class="stats-table">
+  <thead>
+    <tr>
+      <th>Item</th>
+      <th>Estimated Number of Recipes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Planks (All Types)</td>
+      <td>~250 recipes</td>
+    </tr>
+    <tr>
+      <td>Sticks</td>
+      <td>~200 recipes</td>
+    </tr>
+    <tr>
+      <td>Dyes</td>
+      <td>~140 recipes</td>
+    </tr>
+    <tr>
+      <td>Iron Ingots</td>
+      <td>~60 recipes</td>
+    </tr>
+    <tr>
+      <td>Cobblestone</td>
+      <td>~30 recipes</td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+		<div>
+		</div>
+		
+		</main>
+		<!-- Use the footer area to add webpage footer content -->
+		<footer>
+			<p>&copy; Copyright 2025. All Rights Reserved</p>
+			<p><a href="mailto:zaylaw777@gmail.com">zaylaw777@gmail.com</a></p>
+		</footer>
+		
+	</div>
+
+</body>
+</html>

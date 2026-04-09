@@ -1,0 +1,193 @@
+/*
+Author: Zayla Wright
+Date: 12/9/2025
+File name:styles.css
+*/
+
+body, header, nav, main, footer, h1, div, img, ul {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box; /* Added to keep form inputs from overflowing */
+}
+
+body {
+    background-color: #70B237;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- Layout Sections --- */
+header, nav, footer {
+    background-image: url('../images/background.jfif'); 
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: transparent !important; 
+}
+
+header {
+    overflow: auto; 
+    padding: 10px 0;
+}
+
+header img {
+    float: left; 
+    max-width: 300px;
+    height: auto;
+    margin: 20px 30px;
+    filter: drop-shadow(2px 4px 6px rgba(0,0,0,0.5));
+}
+
+nav {
+    clear: both; 
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.2); 
+}
+
+nav ul {
+    list-style-type: none;
+    text-align: center; 
+    padding: 10px 0;
+}
+
+nav li {
+    display: inline-block; 
+    font-size: 1.5em;
+    font-family: "Francois One", sans-serif;
+}
+
+nav li a {
+    display: block;
+    color: #fff;
+    padding: 10px 20px; 
+    text-decoration: none;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+nav li a:hover {
+    background-color: #add8e6; 
+    color: #ffffff;           
+    transition: 0.3s;         
+}
+
+main {
+    background-color:#90eeda; 
+    padding: 4%;
+    font-size: 1.15em;
+    font-family: "Roboto Slab", serif;
+    position: relative;
+    z-index: 1;
+}
+
+main img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%; 
+    border: 5px solid black;
+}
+
+footer {
+    padding: 60px 0; 
+    margin-top: 0;
+    width: 100%;
+    position: relative; 
+    z-index: 2; 
+}
+
+footer p {
+    font-size: 0.85em;
+    text-align: center;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,1); 
+    font-weight: bold;
+}
+
+footer p a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* --- New Contact Form Styles --- */
+#contact-form {
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #f1f1f1; 
+    border: 4px solid #333;    /* Blocky Minecraft border */
+    box-shadow: 6px 6px 0px rgba(0,0,0,0.2);
+}
+
+#contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-family: "Francois One", sans-serif;
+}
+
+#contact-form input, 
+#contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 3px solid #777;
+    font-family: "Roboto Slab", serif;
+    font-size: 1em;
+}
+
+#contact-form textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+/* Reusing your nav-button style but making it look like a "Join Server" button */
+#contact-form .nav-button {
+    width: 100%;
+    background-color: #3c8527; /* Green */
+    color: white;
+    padding: 15px;
+    border: 4px solid #1e4d13;
+    font-family: "Francois One", sans-serif;
+    font-size: 1.2em;
+    cursor: pointer;
+    text-shadow: 2px 2px 0px #1e4d13;
+}
+
+#contact-form .nav-button:hover {
+    background-color: #47a02e;
+    transition: 0.2s;
+}
+
+/* --- Table Styles --- */
+.stats-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    border: 2px solid #000; 
+}
+
+.stats-table th, .stats-table td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #000; 
+}
+
+.stats-table th {
+    background-color: #87CEEB; 
+    color: #fff;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+    font-family: "Francois One", sans-serif;
+}
+
+.stats-table tr {
+    background-color: #ffffff; 
+}
+
+.stats-table tr:nth-child(even) {
+    background-color: #e0f4ff; 
+}
